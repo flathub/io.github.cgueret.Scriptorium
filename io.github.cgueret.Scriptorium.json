@@ -67,8 +67,8 @@
                 {
                     "type": "git",
                     "url": "https://github.com/cgueret/Scriptorium.git",
-                    "tag": "v1.3.2",
-                    "commit": "202d4729844ad2c38b88215903eb44401b4a1c70",
+                    "tag": "v1.3.3",
+                    "commit": "fec8662bd6720548c2af14184f059fb0da7ff9cb",
                     "x-checker-data": {
                         "type": "git",
                         "tag-pattern": "^v([\\d.]+)$"
